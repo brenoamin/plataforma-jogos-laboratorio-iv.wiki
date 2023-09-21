@@ -1,6 +1,7 @@
 <details>
   <summary>Sessão 20/09</summary>
 
+# Sessão 20/09
 ## Resumo
 
 | Ideias | Fatos | Questões| Metas | 
@@ -14,6 +15,7 @@
 <details>
   <summary>Sessão 13/09</summary>
 
+# Sessão 13/09
 ## Resumo
 
 | Ideias | Fatos | Questões| Metas | 
@@ -29,6 +31,7 @@
 <details>
   <summary>Sessão 06/09</summary>
 
+# Sessão 06/09
 ## Resumo
 
 ### Ideias
