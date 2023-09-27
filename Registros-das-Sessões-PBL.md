@@ -5,34 +5,111 @@
 ## Resumo
 
 ### Ideias
-* 
+
+* Gravar audio da reuniao pra transcrever
 
 ### Fatos
-* 
+**SPRITES**
+* É necessário adaptar a máquina de estados idealizadas para vários sprites (não somente para 1);
+* Fatia do vetor de dados utilizando 16 bits
+
+**BACKGROUND**
+* Necessario utilizar apenas uma memória.
+* Utilização de PLL para divisor de clock para os módulos.
+* Modulo MS e Back trabalharem na mesma frequência.
+* Merge precisa de coluna para saber qual posição deve e nao deve fazer merge (nao fazer na linha enviada para exibição)
+
+**PROCESSADOR**
+* Instruções que permitem trabalhar com cores (?)
+* Necessario informar aos modulos de Sprite e Backgroud a posição onde estão.
+
+
+**GERAL**
+* Tamanho interno: 486KB
+* Tamanho do programa: 8MB
+* Tamanho dos sprits:
+* Tamanho do Backgroud:
+* Tamanho SDRAM: 64MB
+* Tamanho SRAM: 2MB
+* Tamanho Flash: 2MB
+
 
 ### Questões
-* 
+
+**SPRITES**
+* Avaliar se a memória do FPGA é suficiente ou se será necessario utilizar SDRAM ou SRAM
+* O principal problema é a ordenação do nível das camadas dos sprites. É necessário que exista algum hardware paralelo para realizar o merge do dos sprites antes de fazer o merge com o background
+* Como armazenar os metadados de ancora e prioridade?
+
+**BACKGROUND**
+* Qual o tamanho do vetor de pixels (fatias) de comunicação entre os módulos? Decidido ser 16 bits.
+* Qual velocidade da SDRAM? (Implica o tamanho da palavra) Chegou em 480 ns em 50MHz.
+* Rever cálculo com equipe de vga e tempo por pixel. Chegou em 640 ns.
+
+**PROCESSADOR**
+* Em qual clock irá trabalhar? (implica em mais uma saida do PLL)
+* Como utilizar as informações de vsync e hsync para encontarmos a posição da imagem? (Pode ser que seja de outro módulo)
+* Como guardar as informações do programa, que será carregada pelo processador?
+
 
 ### Metas
-* 
 
+**GERAL**
+* Começar a utilizar o PD
+
+**SPRITES**
+* Estrutura em para comparação em paralelo
+
+**BACKGROUND**
+* Olhas as documentações do Nios (recomendação para o grupo background)
+* Exibição do VGA
+* Acesso da SDRAM
+
+**PROCESSADOR**
+* Essa semana irá focar no background
+
+### Grupos
+* Time do background (SDRAM e Leitura do bloco RGB)
+  * Mauricio
+  * Gabriel
+  * Yago
+  * Vinicius
+  * Mauricio T.
+
+
+* Time do Sprite (Merge em Paralelismo)
+  * Elber
+  * Matheus
+  * João
+  * Jeisiane
+  * Caique
+
+* Time do Processador
+  * Isaac 
+  * Leandro
+  * Breno
+  * Geraldo
+  * Fábio
+  * Henrique
 
 ## Presentes
 
 | Papel | Nome| Email |
 |-|-|-|
-|COORDENADOR|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
-|SECRETÁRIO(A)|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|COORDENADOR|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|SECRETÁRIO(A)|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
 |PARTICIPANTE|Breno Amin Matos Gomes|brenomatos125@gmail.com|
-|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
+|PARTICIPANTE|Caique Moura Silva|caiquemourasilva@gmail.com|
+|PARTICIPANTE|Fábio Barbosa Braga Santana|fabiobrasan@gmail.com|
+|PARTICIPANTE|Geraldo Santos de Souza Junior|geraldo.souza@ufba.br|
 |PARTICIPANTE|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
 |PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
-|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
 |PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
 |PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
 |PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Maurício Tafarrel|<email>|
 |PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
-|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
+
 
 
 </details>
@@ -55,6 +132,7 @@ por vez.
   * Gabriel
   * Yago
   * Vinicius
+
 * Time do Sprite
   * Elber
   * Matheus
