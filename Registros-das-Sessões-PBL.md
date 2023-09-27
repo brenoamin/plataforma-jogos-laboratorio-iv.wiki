@@ -1,4 +1,45 @@
 <details>
+  <summary>Sessão 27/09</summary>
+
+# Sessão 27/09
+## Resumo
+
+### Ideias
+* 
+
+### Fatos
+* 
+
+### Questões
+* 
+
+### Metas
+* 
+
+
+## Presentes
+
+| Papel | Nome| Email |
+|-|-|-|
+|COORDENADOR|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
+|SECRETÁRIO(A)|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|PARTICIPANTE|Breno Amin Matos Gomes|brenomatos125@gmail.com|
+|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
+|PARTICIPANTE|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
+|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
+|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
+|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
+|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
+
+
+</details>
+
+
+***
+<details>
   <summary>Sessão 20/09</summary>
 
 # Sessão 20/09
@@ -59,48 +100,6 @@ por vez.
 
 
 ***
-<details>
-  <summary>Sessão 27/09</summary>
-
-# Sessão 27/09
-## Resumo
-
-### Ideias
-* 
-
-### Fatos
-* 
-
-### Questões
-* 
-
-### Metas
-* 
-
-
-## Presentes
-
-| Papel | Nome| Email |
-|-|-|-|
-|COORDENADOR|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
-|SECRETÁRIO(A)|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
-|PARTICIPANTE|Breno Amin Matos Gomes|brenomatos125@gmail.com|
-|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
-|PARTICIPANTE|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
-|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
-|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
-|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
-|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
-|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
-|PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
-|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
-
-
-</details>
-
-
-***
-
 
 <details>
   <summary>Sessão 13/09</summary>
