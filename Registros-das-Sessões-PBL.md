@@ -1,3 +1,94 @@
+</details>
+  <summary>Sessão 04/10</summary>
+
+# Sessão 04/10
+## Resumo
+
+### Ideias
+
+* [Background] Wagner sugeriu explorar a possibilidade usar um clock com 75 MHz
+* [Background] Wagner sugeriu a possibilidade de utilizar a SRAM porque ela é menor, mas é mais rápida. Será que faz sentido?
+* [Sprites] Wagner sugeriu -> Primeiro pense em funcionalidade (pense na verificação funcional) e depois pense no paralelismo dessa atividade. Como vai ser feito o tratamento dos sprites? Como vai ser o algoritmo de tratamento dos sprites? 
+* [Sprites] [Comparador] Dado a coluna atual do VGA e a linha atual do VGA. Quais são os sprites que estão encaixados na tirinha que no exemplo eram 4 pixels? Há um processo de deslocamento para que se correlacione o display do sprite e o posicionamento da memória
+* [Sprites] Essa memória que tem 32 ids, pode ser quebrado em 32 memórias para que o acesso  possa ser feito em paralelo
+
+### Fatos
+**SPRITES**
+* [Sprites] Relacionar o ID com o posicionamento na memória (SPRITE_POS). Precisamos verificar se um dado sprite está na faixa estabelecida
+
+**BACKGROUND**
+
+**PROCESSADOR**
+* Implementar as instruções diretamente no processador é mais rápido do que criar um compilador. Contudo para fazer no processador vai ser mais difícil.
+
+
+### Questões
+
+**SPRITES**
+
+**BACKGROUND**
+* Como carregar as memórias internas na placa?
+
+**PROCESSADOR**
+
+### Metas
+
+**SPRITES**
+* Conseguir desenvolver o comparador trabalhado em sala
+
+**BACKGROUND**
+ * Vinicius está se preocupando com os atrasos envolvidos no processo de implementação do background. 
+
+**PROCESSADOR**
+* O time do processador essa semana focará no desenvolvimento da arquitetura do processador. O objetivo é criar a arquitetura utilizando como base as instruções, pesquisas dos integrantes do time, detalhamento na folha de projeto e as discussões em sala.
+
+### Grupos
+* Time do background (SDRAM e Leitura do bloco RGB)
+  * Mauricio
+  * Gabriel
+  * Yago
+  * Vinicius
+  * Mauricio T.
+
+
+* Time do Sprite (Merge em Paralelismo)
+  * Elber
+  * Matheus
+  * João
+  * Jeisiane
+  * Caique
+
+* Time do Processador
+  * Isaac 
+  * Leandro
+  * Breno
+  * Geraldo
+  * Fábio
+  * Henrique
+
+## Presentes
+
+| Papel | Nome| Email |
+|-|-|-|
+|COORDENADOR|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
+|SECRETÁRIO(A)|Breno Amin Matos Gomes|brenomatos125@gmail.com|
+|PARTICIPANTE|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
+|PARTICIPANTE|Caique Moura Silva|caiquemourasilva@gmail.com|
+|PARTICIPANTE|Fábio Barbosa Braga Santana|fabiobrasan@gmail.com|
+|PARTICIPANTE|Geraldo Santos de Souza Junior|geraldo.souza@ufba.br|
+|PARTICIPANTE|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
+|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
+|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Maurício Tafarrel|<email>|
+|PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
+|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
+|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
+
+</details>
+
 <details>
   <summary>Sessão 27/09</summary>
 
