@@ -1,4 +1,138 @@
 </details>
+  <summary>Sessão 11/10</summary>
+
+# Sessão 11/10
+## Resumo
+
+### Ideias
+
+**[Sprites]** 
+
+Wagner sugeriu que a linha e a coluna devem estar deslocadas. É preciso estar com 16 pixels de antecedência. Alem disso, é preciso preparar 16 pixels enquanto 16 pixels estão sendo mostrados. Enquanto uma coisa está sendo exibida, a outra está sendo preparada. (16 ou 32, a gente que escolhe, a depender da temporização)
+
+A saída do merge para o VGA tem dois registradores, A e B.  O VGA vai pegar os dados A e exibir os dados do A, depois vai exibir B e assim sucessivamente...
+
+Quem alimenta o A e quem alimenta o B?
+
+* O A é alimentando pelo primeiro registrador do sprites e do background  
+* O B é alimentando pelo primeiro registrador do sprites e do background
+
+Sempre vão chegar dois registradores no VGA. Um vai estar sendo lido e o outro vai estar em espera. O que está em espera pode ser sobrescrito. (Estados -> LIDO/ATUALIZADO/LIBERADO PARA ESCRITA)sugeriu explorar a possibilidade usar um clock com 75 MHz.
+
+**[Background]** 
+
+Tanto para o módulo do background, quanto para o módulo do sprites. Ele vai ter que ficar em espera até que o A esteja disponível para receber mais informações. Não tem o que fazer, ele vai ficar em espera.
+
+Uma Flag pode ser utilizada para realizar esse controle de quando a escrita/leitura pode ser feita. Pode ser mais de uma flag, vai depender dos estados possíveis para essa máquina de estado
+* O bloco merge decide quem vai para a saída o A ou o B
+* O VGA é estúpido, ele pega o que tá na entrada dele e exibe. O dado só precisa ser correto. Pensa numa máquina de estados que trabalha de 32 em 32. De 0 a 15 ela lê dados de A e joga para a saída  De 16 a 31 ela lê dados de B e joga para a saída. Quando ela trocar de registrador A, a gente sabe que o A já está liberado. Processa 16 e trabalha com 32
+
+Esse mesmo sincronismo na inserção de dados tem que ser repetido para outros módulos também. Além do Background, os Sprites também comutam sua saída de A para B. Concretizou os dados no A? Ele vai para B e assim sucessivamente. Não precisa criar um mecanismo muito robusto pra controlar isso. Basta trabalhar com sincronismo, a gente tem tempo de todos os processos.
+
+**[PROCESSOR]** 
+
+Tomando-se como exemplo os registradores R5 e R6, onde nós queremos somar R5 com R6. Na prática eu posso deixar R5 como pendente de execução, assim como R6 pendente de resultado. Nos registradores que não estão sendo operados, eles ficam zerados.
+
+Para criar um pipeline, pode ser criado um contador decrescente. O contador vai informar em que estágio eu posso pegar a informação. O dado pode estar na saída da ULA, MEM_DATA, Entrada do MUX etc. E com um case a gente seleciona de quem a gente lê.
+ 
+É necessário informar uma codificação para ele entender onde ele deve pegar. Além de uma flag para instrução de descarte, basta não mexer na pilha, memória ou write back.
+
+Na coleta do dado de instrução que fica na memória de programa,  considera-se que a memória pode ser indexada a byte, portanto o +4 existe.
+*  São 4 leituras.  Mas eu posso fazer uma leitura de 1 a 1;
+* A memória por padrão é indexada.
+
+### Fatos
+
+**[Sprites]** 
+
+CMP altera above, equal below
+
+- São 32 níveis de sprites. 
+- ID do sprite é o desenho
+-  mandou dar um retorno e a pilha tá vazia/pilha cheia/ error é divisão por zero.
+- Atribuir OPCODE
+- É necessário ter um passo a passo.
+- Preciso pensar em algo para já colocar em prática
+
+**[PROCESSOR]**
+
+O Rflag deve fazer operações com 33 bits e observar o bit mais significado
+
+Se ele não é atualizado integralmente. Ele é uma coisa que é resultado de uma sequência de estados. O RFlags é um retrato do resultado de várias instruções
+
+
+
+### Questões
+
+**[SPRITES]**
+
+**[BACKGROUND]**
+
+**[PROCESSADOR]**
+
+### Metas
+
+**[SPRITES]**
+ * Matheus irá procurar módulos no Plataform Designer que estão prontos e podem ser utilizados para compor o sprite;
+ * Elber está tentando redesenhar a máquina de estados considerando paralelismo.
+
+**[BACKGROUND]**
+ * Maurício e Vinícius vão utilizar um módulo pronto do Plataform Designer para fazer uma disponibilização do background. [ Wagner] Lembrou que é preciso disponibilizar entradas/saídas para o projeto;
+ * Maurício vai comparar o comportamento dos dois módulos e depois vai decidir por qual abordagem seguir;
+
+**[PROCESSADOR]**
+* O time do processador essa semana focará no desenvolvimento da arquitetura do processador. O objetivo é criar a arquitetura utilizando como base as instruções, pesquisas dos integrantes do time, detalhamento na folha de projeto e as discussões em sala.
+
+### Grupos
+* Time do background (SDRAM e Leitura do bloco RGB)
+  * Mauricio
+  * Gabriel
+  * Yago
+  * Vinicius
+  * Mauricio T.
+
+
+* Time do Sprite (Merge em Paralelismo)
+  * Elber
+  * Matheus
+  * João
+  * Jeisiane
+  * Caique
+
+* Time do Processador
+  * Isaac 
+  * Leandro
+  * Breno
+  * Geraldo
+  * Fábio
+  * Henrique
+
+## Presentes
+
+| Papel | Nome| Email |
+|-|-|-|
+|COORDENADOR|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+|SECRETÁRIO|Breno Amin Matos Gomes|brenomatos125@gmail.com|
+|PARTICIPANTE|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
+|PARTICIPANTE|Caique Moura Silva|caiquemourasilva@gmail.com|
+|PARTICIPANTE|Fábio Barbosa Braga Santana|fabiobrasan@gmail.com|
+|PARTICIPANTE|Geraldo Santos de Souza Junior|geraldo.souza@ufba.br|
+|PARTICIPANTE|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
+|PARTICIPANTE|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
+|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
+|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Maurício Tafarrel|<email>|
+|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
+|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
+|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
+
+</details>
+
+
+
+</details>
   <summary>Sessão 04/10</summary>
 
 # Sessão 04/10
