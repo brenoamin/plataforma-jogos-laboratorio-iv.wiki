@@ -13,7 +13,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves||||À partir das 19:00|Dia todo|x|À partir das 19:00|
+|Luís Henrique Spínola das Neves||||À partir das 19:00|Dia todo|X|À partir das 19:00|
 |Matheus Oliver de Carvalho Cerqueira|X|X| |X| | | |
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
@@ -35,7 +35,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves||À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|x|À partir das 19:00|
+|Luís Henrique Spínola das Neves||À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|X|À partir das 19:00|
 |Matheus Oliver de Carvalho Cerqueira|X| | |X|X|X|X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
@@ -57,7 +57,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves|x|À partir das 19:00|À partir das 19:00|À partir das 20:00|ENADE|x|À partir das 19:00|
+|Luís Henrique Spínola das Neves|X|À partir das 19:00|À partir das 19:00|À partir das 20:00|ENADE|X|À partir das 19:00|
 |Matheus Oliver de Carvalho Cerqueira|X| | | |ENADE| |X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
@@ -79,7 +79,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves|x|À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|x|À partir das 19:00|
+|Luís Henrique Spínola das Neves|X|À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|X|À partir das 19:00|
 |Matheus Oliver de Carvalho Cerqueira|X| | |X| | |X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
@@ -100,7 +100,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves|x|
+|Luís Henrique Spínola das Neves|X|
 |Matheus Oliver de Carvalho Cerqueira|X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
