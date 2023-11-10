@@ -594,7 +594,7 @@ por vez.
 
 **Processador:**
 * ULA etapa com maior dificuldade. Sem estimativa de tempo para finalização dos passos.
-* Distribuição de horários fixos.
+* Distribuição de horários fixos para cumprimento das atividades.
 
 **Sprites:**
 * Refazer os módulos considerando os deslocamentos. O encontro do 4 mais altos foi feito antes.
