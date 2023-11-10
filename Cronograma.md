@@ -100,7 +100,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves|
+|Luís Henrique Spínola das Neves|x|
 |Matheus Oliver de Carvalho Cerqueira|X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
