@@ -539,39 +539,35 @@ por vez.
 
 
 <details>
-  <summary>Sessão 06/09</summary>
+  <summary>Sessão 09/11</summary>
 
 # Sessão 09/11
 ## Resumo
 
 ### Ideias
 
-*Realinhar trabalhos e reabalancear as atividades:** Decidido a cada dois dias.
-*Gravar reunião?** Não.
-* Reunião a cada dois dias.
-* Sem gravação de reunião.
+* Realinhar trabalhos e reabalancear as atividades:
+* Reunião a cada dois dias. Sem gravação.
 * Reunião agora em geral, em tratar por grupos, para maior sinergia.
 * Unir os grupos de BG e Sprit para finalização, por serem módulos de natureza parecida.
-* Organização de pessoas e horário para participação das atividades inter*aulas.
+* Organização de pessoas e horário para participação das atividades inter-aulas.
 * Quem ficar com a placa e puder, testar o módulo de interrupção para uso do controle.
 
 ### Fatos
-* Faltam 30 dias para entrega. Entrega dia 06/11.
-* Processador possui faixas para poder interferir na estrutura de dados (dos sprites e processadores).
-* Necessário parar de usar 16 bits antes ().
-* Colocar sinal de controle (flag work_progress) em BG e Sprites durante operação. Se o processador precisar fazer algo, precisa verificar o flag.
-  * Observação: Necessário parar uma quantidade de bits antes, que é a quantidade que se está trabalhando o "pedaço".
+* Faltam 30 dias para entrega. Entrega dia 06/12.
+* Processador possui faixas de tempo para poder interferir na estrutura de dados (dos sprites e processadores). A faixa de tempo é quando não há escrita na tela (área visivel). Necessário parar de usar 16 bits antes, quantidade que se está trabalhando o "pedaço".
+* Colocar sinal de controle (flag work_progress) em BG e Sprites durante operação. Se o processador precisar fazer algo, precisa verificar o flag. 
 
-**Processador:**
+**Processador
 * Falta controlador de interrupção.
 * O foco está sendo aqui: nas tarefas em nível de instrução.
 * Pendente algumas conexões com os demais módulos.
 * Feito em Assembly.
 
-**Sprites:**
+**Sprites
 * Sprites já carregados na memória desde o início.
 
-**BG:**
+**BG
 * Possível utilizar aplicativo do Altera para carregamento no FPGA.
 * Leitura da SDRAM: Via fopen. Está feito.
 * TB do VGA. Está feito.
