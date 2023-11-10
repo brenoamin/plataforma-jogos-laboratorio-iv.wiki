@@ -13,6 +13,7 @@
   - [ ] SAÍDA: G (8bits)
   - [ ] SAÍDA: B (8bits)
   - [ ] SAÍDA: posicao (x, y)
+  - [ ] SAÍDA: Flag_Working_bg
 - [ ] VGA
   - [ ] ENTRADA: R (8bits)
   - [ ] ENTRADA: G (8bits)
@@ -33,23 +34,29 @@
   - [ ] ENTRADA: Sprite_Collision_BG
   - [ ] **ENTRADA: O QUE VEM DO CONTROLE DE INTERRUPÇÃO?**
   - [ ] **ENTRADA: VÃO USAR O PLL?**
+  - [ ] ENTRADA: Flag_Working_bg
+  - [ ] ENTRADA: Flag_Working_sp
   - [ ] SAÍDA: H_POS
   - [ ] SAÍDA: V_POS
   - [ ] SAÍDA: Sprite_ID
   - [ ] SAÍDA: Sprite_POS
   - [ ] SAÍDA: Sprite_level
+  - [ ] SAÍDA: Audio
 - [ ] Controle de Interrupção
   - [ ] A definir entradas
   - [ ] A definir saídas
 - [ ] Input Gamepad
-  - [ ] A definir entradas
-  - [ ] A definir saídas
+  - [ ] **A definir entradas**
+  - [ ] **A definir saídas**
+- [ ] Output Audio
+  - [ ] **A definir entradas**
+  - [ ] **A definir saídas**
 - [ ] RESET
   - [ ] ENTRADA: Input_Button
   - [ ] SAÍDA: RST
 - [ ] Compilador do jogo
-  - [ ] A definir entradas
-  - [ ] A definir saídas
+  - [ ] **A definir entradas**
+  - [ ] **A definir saídas**
 
 ## Equipe Sprites
 - [ ] Sprite
@@ -82,6 +89,7 @@
   - [ ] ENTRADA: G_sp (8bits)
   - [ ] ENTRADA: B_sp (8bits)
   - [ ] ENTRADA: ACK/EN_REGISTER
+  - [ ] SAÍDA: Flag_Working_sprite
   - [ ] SAÍDA: ACK/EN_REGISTER
   - [ ] SAÍDA: R (8bits)
   - [ ] SAÍDA: G (8bits)
