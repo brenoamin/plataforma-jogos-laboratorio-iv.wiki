@@ -26,6 +26,7 @@
 |-|-|-|-|-|-|-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
+|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|
 |Gabriel Souza de Andrade|
@@ -47,6 +48,7 @@
 |-|-|-|-|-|-|-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
+|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|
 |Gabriel Souza de Andrade|
@@ -68,6 +70,7 @@
 |-|-|-|-|-|-|-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
+|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|
 |Gabriel Souza de Andrade|
@@ -89,7 +92,7 @@
 |-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
-|Gabriel Souza de Andrade|
+|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h|||Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
