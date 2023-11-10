@@ -13,7 +13,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|
-|Matheus Oliver de Carvalho Cerqueira|
+|Matheus Oliver de Carvalho Cerqueira|X|X| |X| | | |
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -34,7 +34,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|
-|Matheus Oliver de Carvalho Cerqueira|
+|Matheus Oliver de Carvalho Cerqueira|X| | |X|X|X|X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -55,7 +55,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|
-|Matheus Oliver de Carvalho Cerqueira|
+|Matheus Oliver de Carvalho Cerqueira|X| | | |ENADE| |X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -76,7 +76,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|
-|Matheus Oliver de Carvalho Cerqueira|
+|Matheus Oliver de Carvalho Cerqueira|X| | |X| | |X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -97,7 +97,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|
-|Matheus Oliver de Carvalho Cerqueira|
+|Matheus Oliver de Carvalho Cerqueira|X|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
