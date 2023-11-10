@@ -614,8 +614,11 @@ por vez.
 |PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
 |PARTICIPANTE|Joao Rios Costa Silva Junior|joaorcsj@ufba.br|
 |PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Maurício Tafarrel|<email>|
 |PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
 |PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
 
 </details>
 
