@@ -558,23 +558,23 @@ por vez.
 * Processador possui faixas de tempo para poder interferir na estrutura de dados (dos sprites e processadores). A faixa de tempo é quando não há escrita na tela (área visivel). Necessário parar de usar 16 bits antes, quantidade que se está trabalhando o "pedaço".
 * Colocar sinal de controle (flag work_progress) em BG e Sprites durante operação. Se o processador precisar fazer algo, precisa verificar o flag. 
 
-**Processador
+**Processador**
 * Falta controlador de interrupção.
 * O foco está sendo aqui: nas tarefas em nível de instrução.
 * Pendente algumas conexões com os demais módulos.
 * Feito em Assembly.
 
-**Sprites
+**Sprites**
 * Sprites já carregados na memória desde o início.
 
-**BG
+**BG**
 * Possível utilizar aplicativo do Altera para carregamento no FPGA.
 * Leitura da SDRAM: Via fopen. Está feito.
 * TB do VGA. Está feito.
 * Saída de V syn e H sync para o merge está ok.
 
 **Sprites:**
-* Fluxo de acordo, porém com falha na competição. Necessário rever o posicionamento.
+* Fluxo de acordo, porém com falha na concepção. Necessário rever o posicionamento do ponto de escrita dentro do sprit antes de trazer os 6 da camada mais alta.
 
 ### Questões:
 **BG:**
@@ -597,6 +597,26 @@ por vez.
 * Distribuição de horários fixos.
 
 **Sprites:**
-* Refazer os módulos considerando os deslocamentos. O encontro do 4 mais altos foram feitos antes.
+* Refazer os módulos considerando os deslocamentos. O encontro do 4 mais altos foi feito antes.
+* Já trabalhar com os sprits na memória
+
+
+## Presentes
+
+| Papel | Nome| Email |
+|-|-|-|
+|COORDENADOR(A)|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|SECRETÁRIO(A)|Elber Victor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
+|PARTICIPANTE|Breno Amin Matos Gomes|brenomatos125@gmail.com|
+|PARTICIPANTE|Caique Moura Silva|caiquemourasilva@gmail.com|
+|PARTICIPANTE|Fábio Barbosa Braga Santana|fabiobrasan@gmail.com|
+|PARTICIPANTE|Geraldo Santos de Souza Junior|geraldo.souza@ufba.br|
+|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
+|PARTICIPANTE|Joao Rios Costa Silva Junior|joaorcsj@ufba.br|
+|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
+|PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+
+</details>
 
 ---
