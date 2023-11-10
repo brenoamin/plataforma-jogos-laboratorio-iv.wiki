@@ -13,7 +13,7 @@
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
-|Luís Henrique Spínola das Neves|||||à partir das 19:00|o dia todo|x|
+|Luís Henrique Spínola das Neves||||à partir das 19:00|o dia todo|x|à partir das 19:00|
 |Matheus Oliver de Carvalho Cerqueira|X|X| |X| | | |
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
