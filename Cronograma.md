@@ -84,7 +84,7 @@
 ----------------------
 # Semana 5-5
 
-| INTEGRANTES | Quarta 06/12 | 07/12 | 08/12 | 09/12| 10/12 | 11/12 | 12/12 Terça|
+| INTEGRANTES | Quarta 06/12 (Entrega)|
 |-|-|-|-|-|-|-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
