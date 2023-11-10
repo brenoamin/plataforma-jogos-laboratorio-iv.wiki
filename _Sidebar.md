@@ -1,0 +1,90 @@
+# Checklist de Módulos
+
+## Equipe Background
+- [ ] Background
+  - [ ] ENTRADA: H_pos
+  - [ ] ENTRADA: V_pos
+  - [ ] ENTRADA: R (8bits)
+  - [ ] ENTRADA: G (8bits)
+  - [ ] ENTRADA: B (8bits)
+  - [ ] ENTRADA: CLK
+  - [ ] ENTRADA: RST
+  - [ ] SAÍDA: R (8bits)
+  - [ ] SAÍDA: G (8bits)
+  - [ ] SAÍDA: B (8bits)
+  - [ ] SAÍDA: posicao (x, y)
+- [ ] VGA
+  - [ ] ENTRADA: R (8bits)
+  - [ ] ENTRADA: G (8bits)
+  - [ ] ENTRADA: B (8bits)
+  - [ ] SAÍDA: HS (10bits)
+  - [ ] SAÍDA: VS (10bits)
+- [ ] SDRAM
+  - [ ] ENTRADA: Imagem Background
+  - [ ] ENTRADA: CLK
+  - [ ] ENTRADA: RST
+  - [ ] SAÍDA: R (8bits)
+  - [ ] SAÍDA: G (8bits)
+  - [ ] SAÍDA: B (8bits)
+
+## Equipe Processador
+- [ ] Processador
+  - [ ] ENTRADA: RST
+  - [ ] ENTRADA: Sprite_Collision_BG
+  - [ ] **ENTRADA: O QUE VEM DO CONTROLE DE INTERRUPÇÃO?**
+  - [ ] **ENTRADA: VÃO USAR O PLL?**
+  - [ ] SAÍDA: H_POS
+  - [ ] SAÍDA: V_POS
+  - [ ] SAÍDA: Sprite_ID
+  - [ ] SAÍDA: Sprite_POS
+  - [ ] SAÍDA: Sprite_level
+- [ ] Controle de Interrupção
+  - [ ] A definir entradas
+  - [ ] A definir saídas
+- [ ] Input Gamepad
+  - [ ] A definir entradas
+  - [ ] A definir saídas
+- [ ] RESET
+  - [ ] ENTRADA: Input_Button
+  - [ ] SAÍDA: RST
+- [ ] Compilador do jogo
+  - [ ] A definir entradas
+  - [ ] A definir saídas
+
+## Equipe Sprites
+- [ ] Sprite
+  - [ ] ENTRADA: CLK
+  - [ ] ENTRADA: CLK_25
+  - [ ] ENTRADA: RST
+  - [ ] ENTRADA: Sprites
+  - [ ] ENTRADA: H_POS
+  - [ ] ENTRADA: V_POS
+  - [ ] ENTRADA: Sprite_ID
+  - [ ] ENTRADA: Sprite_POS
+  - [ ] ENTRADA: Sprite_level
+  - [ ] ENTRADA: ACK/EN_REGISTER
+  - [ ] SAÍDA: ACK/EN_REGISTER
+  - [ ] SAÍDA: R (8bits)
+  - [ ] SAÍDA: G (8bits)
+  - [ ] SAÍDA: B (8bits)
+  - [ ] SAÍDA: posicao (x, y)
+- [ ] Memória
+  - [ ] ENTRADA: Sprites
+  - [ ] SAÍDA: Sprites
+- [ ] Merge
+  - [ ] ENTRADA: Sprite_Collision_BG
+  - [ ] ENTRADA: CLK
+  - [ ] ENTRADA: RST
+  - [ ] ENTRADA: R_bg (8bits)
+  - [ ] ENTRADA: G_bg (8bits)
+  - [ ] ENTRADA: B_bg (8bits)
+  - [ ] ENTRADA: R_sp (8bits)
+  - [ ] ENTRADA: G_sp (8bits)
+  - [ ] ENTRADA: B_sp (8bits)
+  - [ ] ENTRADA: ACK/EN_REGISTER
+  - [ ] SAÍDA: ACK/EN_REGISTER
+  - [ ] SAÍDA: R (8bits)
+  - [ ] SAÍDA: G (8bits)
+  - [ ] SAÍDA: B (8bits)
+  - [ ] SAÍDA: posicao_bg (x, y)
+  - [ ] SAÍDA: posicao_sp (x, y)
