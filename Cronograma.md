@@ -85,7 +85,7 @@
 # Semana 5-5
 
 | INTEGRANTES | Quarta 06/12 (Entrega)|
-|-|-|-|-|-|-|-|-|
+|-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
 |Gabriel Souza de Andrade|
