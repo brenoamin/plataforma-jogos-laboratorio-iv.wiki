@@ -14,7 +14,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves||||À partir das 19:00|Dia todo|X|À partir das 19:00|
-|Matheus Oliver de Carvalho Cerqueira|X|X| |X| | | |
+|Matheus Oliver de Carvalho Cerqueira|A partir de 17:30|A partir de 17:30| |Dia todo| | | |
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -36,7 +36,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves||À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|X|À partir das 19:00|
-|Matheus Oliver de Carvalho Cerqueira|X| | |X|X|X|X|
+|Matheus Oliver de Carvalho Cerqueira|A partir de 17:30| | |Dia todo|Dia todo|A partir de 17:30|A partir de 17:30|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -58,7 +58,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|X|À partir das 19:00|À partir das 19:00|À partir das 20:00|ENADE|X|À partir das 19:00|
-|Matheus Oliver de Carvalho Cerqueira|X| | | |ENADE| |X|
+|Matheus Oliver de Carvalho Cerqueira|A partir de 17:30| | | |ENADE| |A partir de 17:30|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -80,7 +80,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|X|À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|X|À partir das 19:00|
-|Matheus Oliver de Carvalho Cerqueira|X| | |X| | |X|
+|Matheus Oliver de Carvalho Cerqueira|A partir de 17:30| | |Dia todo| | |A partir de 17:30|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
@@ -101,7 +101,7 @@
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|X|
-|Matheus Oliver de Carvalho Cerqueira|X|
+|Matheus Oliver de Carvalho Cerqueira|A partir de 17:30|
 |Maurício dos Santos de Jesus|
 |Vinícius Reis Ferreira|
 |Yago Cunha Martins Rodrigues|
