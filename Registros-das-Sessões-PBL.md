@@ -1,4 +1,136 @@
 </details>
+  <summary>Sessão 25/10</summary>
+
+# Sessão 25/10
+
+### ATUALIZAÇÕES
+
+**[BACKGROUND]**
+
+* Módulo VGA já foi implementado, os scripts de conversão de imagens já foram feitos e o esquemático do platform design está em andamento.
+
+**[SPRITES]**
+
+* As ideias foram compiladas e organizadas no intuito de começar a modelagem da máquina de estados. O módulo de sprites foi modularizado e foi inicializado os sub-módulos de entrada (conta h_sync), o controlador, ordenador, encontra a linha e encontra camada.
+
+**[PROCESSOR]**
+
+* Foram implementadas algumas operações da ULA e um banco de registradores que já estão conectados. 
+
+
+
+### PARA FAZER
+
+**[BACKGROUND]**
+
+* Finalizar o controlador da SDRAM e o Merge.
+
+**[SPRITES]**
+
+* Finalizar a escrita em verilog dos sub-módulos do módulo sprite e interligar todos eles para iniciar o processo de testbench.
+
+**[PROCESSOR]**
+
+* Definir sub-módulos, avaliar um registrador de estados para os registradores, discutir a possibilidade de comunicação com dispositivos de E/S. 
+
+
+
+### IDEIAS
+
+**[BACKGROUND]**
+
+* Existe um aplicativo no quartus para gravar a imagem na memória SDRAM. Tem um arquivinho chato que precisa ser mudado para carregar a imagem.
+
+**[SPRITES]**
+
+* Focar na ordenação dos sprites, tentar seguir a sugestão da aula anterior.
+
+**[PROCESSOR]**
+
+* PROCURAR POR SEGA GENESIS MEGA DRIVE CONTROLE FPGA, para decodificar informação e criar a interface para entender as entradas do controle e se comunicar com o processador. É necessário olhar o interfaceamento com o FPGA para quando haver alguma ação de um controle externo haver uma interrupção para que o personagem possa ser movido. Isso pode ser feito por um registrador ou diretamente na memória. O pick manda uma interrupção, analisa a mesma e envia a informação para o processador. O processador executa e empilha a instrução e desvia para uma sub-rotina que trata a leitura da posição de memória/registrador. É possível criar uma função IN/OUT no processador. Universidade de Alberta;
+* Utilizar o fowarding para evitar erros do programador.
+
+
+
+### IMPORTANTE!!!
+
+
+	Validar os resultados no Time Analyser e no Multisim para evitar dificuldades nas implementações no FPGA.
+	
+	É necessário ter 16 pixels antecipados a cada amostragem da imagem no VGA. 
+	
+	É interessante fazer contadores separados para cada módulo, pra evitar uma temporização errônea. 
+	
+	É essencial que alguém defina as estruturas primordiais do projeto, como temporização e dados. Fábio ficará responsável por essa tarefa.
+	
+	É importante começar os testes no FPGA.
+
+
+
+### QUESTÕES	
+
+* Como os dados serão configurados?
+
+* Qual a frequência que cada módulo estará operando?
+
+
+### Grupos
+* Time do background (SDRAM e Leitura do bloco RGB)
+  * Mauricio
+  * Gabriel
+  * Yago
+  * Vinicius
+  * Mauricio T.
+
+
+* Time do Sprite (Merge em Paralelismo)
+  * Elber
+  * Matheus
+  * João
+  * Jeisiane
+  * Caique
+
+* Time do Processador
+  * Isaac 
+  * Leandro
+  * Breno
+  * Geraldo
+  * Fábio
+  * Henrique
+
+## Presentes
+
+| Papel | Nome| Email |
+|-|-|-|
+|COORDENADOR|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
+|SECRETÁRIO|Isaac Pereira da Conceição Araújo|isaacpca@ufba.br|
+|PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
+|PARTICIPANTE|Caique Moura Silva|caiquemourasilva@gmail.com|
+|PARTICIPANTE|Fábio Barbosa Braga Santana|fabiobrasan@gmail.com|
+|PARTICIPANTE|Geraldo Santos de Souza Junior|geraldo.souza@ufba.br|
+|PARTICIPANTE|Breno Amin Matos Gomes|brenomatos125@gmail.com|
+|PARTICIPANTE|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
+|PARTICIPANTE|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
+|PARTICIPANTE|Leandro dos Santos Gama|leandro.gama@ufba.br|
+|PARTICIPANTE|Luís Henrique Spínola das Neves|neveshenrique00@gmail.com|
+|PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
+|PARTICIPANTE|Maurício Tafarrel|<email>|
+|PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
+|PARTICIPANTE|João Rios Costa Silva Júnior|joaorcsj@ufba.br|
+|PARTICIPANTE|Gabriel Souza de Andrade|gabriel.andrad4@gmail.com|
+
+</details>
+
+
+
+
+
+
+
+
+
+
+</details>
   <summary>Sessão 11/10</summary>
 
 # Sessão 11/10
