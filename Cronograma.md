@@ -32,7 +32,7 @@
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
-|Jeisiane Macedo da Silva|
+|Jeisiane Macedo da Silva|||A partir das 19:00|13h às 19|Dia todo|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves||À partir das 19:00|À partir das 19:00|À partir das 20:00|Dia todo|X|À partir das 19:00|
