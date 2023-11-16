@@ -54,7 +54,7 @@
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
-|Jeisiane Macedo da Silva|A partir das 21:00|A partir das 20:00|A partir das 19:00|13h às 19h|Dia todo|A partir das 20:00|A partir das 20:00|
+|Jeisiane Macedo da Silva|A partir das 21:00|A partir das 20:00|A partir das 19:00|13h às 19h|Dia todo|
 |João Rios Costa Silva Júnior|
 |Leandro dos Santos Gama|
 |Luís Henrique Spínola das Neves|X|À partir das 19:00|À partir das 19:00|À partir das 20:00|ENADE|X|À partir das 19:00|
