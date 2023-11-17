@@ -28,7 +28,7 @@
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
-|Fábio Barbosa Braga Santana|
+|Fábio Barbosa Braga Santana||||9h às 17h|9h às 0h|9h às 0h|18h30 às 0h|
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
@@ -50,7 +50,7 @@
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
-|Fábio Barbosa Braga Santana|
+|Fábio Barbosa Braga Santana|21h às 0h|18h30 às 0h|18h30 às 0h|9h às 0h|ENADE|18h30 às 0h|18h30 às 0h|
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
@@ -72,7 +72,7 @@
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
-|Fábio Barbosa Braga Santana|
+|Fábio Barbosa Braga Santana|21h às 0h|18h30 às 0h|18h30 às 0h|9h às 0h|9h às 0h|18h30 às 0h|18h30 às 0h|
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
@@ -92,8 +92,9 @@
 |-|-|
 |Breno Amin Matos Gomes|
 |Caique Moura Silva|
-|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h|||Gabriel Souza de Andrade|
-|Fábio Barbosa Braga Santana|
+|Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
+|Gabriel Souza de Andrade|
+|Fábio Barbosa Braga Santana|21h às 0h|
 |Gabriel Souza de Andrade|
 |Geraldo Santos de Souza Júnior|
 |Isaac Pereira da Conceição Araújo|
