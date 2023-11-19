@@ -68,7 +68,7 @@
 
 | INTEGRANTES | Quarta 29/11 | 30/11 | 01/12 | 02/12| 03/12 | 04/12 | 05/12 Terça|
 |-|-|-|-|-|-|-|-|
-|Breno Amin Matos Gomes|
+|Breno Amin Matos Gomes|21h à 0h||19h à 19h40|21h à 0h|Dia todo|Dia todo|18h à 20h|19h à 19h40|
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
@@ -90,7 +90,7 @@
 
 | INTEGRANTES | Quarta 06/12 (Entrega)|
 |-|-|
-|Breno Amin Matos Gomes|
+|Breno Amin Matos Gomes|A partir de 18h|
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
