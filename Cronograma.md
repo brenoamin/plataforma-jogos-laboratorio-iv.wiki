@@ -24,7 +24,7 @@
 
 | INTEGRANTES | Quarta 15/11 | 16/11 | 17/11 | 18/11 | 19/11 | 20/11 | 21/11 Terça| 
 |-|-|-|-|-|-|-|-|
-|Breno Amin Matos Gomes|
+|Breno Amin Matos Gomes|21h à 0h||19h à 19h40|21h à 0h|Dia todo|Dia todo||
 |Caique Moura Silva|
 |Elber Vitor Gonzaga Cerqueira|21h à 0h||20h à 0h|Dia todo|Dia todo|20h à 0h||
 |Gabriel Souza de Andrade|
