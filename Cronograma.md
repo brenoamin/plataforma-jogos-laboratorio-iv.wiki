@@ -52,7 +52,7 @@
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|21h às 0h|18h30 às 0h|18h30 às 0h|9h às 0h|ENADE|18h30 às 0h|18h30 às 0h|
 |Gabriel Souza de Andrade|
-|Geraldo Santos de Souza Júnior|
+|Geraldo Santos de Souza Júnior|x|A partir das 18:00|A partir das 18:00|Dia todo|Dia todo|A partir das 18:00|A partir das 18:00|
 |Isaac Pereira da Conceição Araújo|
 |Jeisiane Macedo da Silva|A partir das 21:00|A partir das 20:00|A partir das 19:00|13h às 19h|ENADE|
 |João Rios Costa Silva Júnior|
@@ -74,7 +74,7 @@
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|21h às 0h|18h30 às 0h|18h30 às 0h|9h às 0h|9h às 0h|18h30 às 0h|18h30 às 0h|
 |Gabriel Souza de Andrade|
-|Geraldo Santos de Souza Júnior|
+|Geraldo Santos de Souza Júnior|x|A partir das 18:00|A partir das 18:00|Dia todo|Dia todo|A partir das 18:00|A partir das 18:00|
 |Isaac Pereira da Conceição Araújo|
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
@@ -96,7 +96,7 @@
 |Gabriel Souza de Andrade|
 |Fábio Barbosa Braga Santana|21h às 0h|
 |Gabriel Souza de Andrade|
-|Geraldo Santos de Souza Júnior|
+|Geraldo Santos de Souza Júnior|x|A partir das 18:00|A partir das 18:00|Dia todo|Dia todo|A partir das 18:00|A partir das 18:00|
 |Isaac Pereira da Conceição Araújo|
 |Jeisiane Macedo da Silva|
 |João Rios Costa Silva Júnior|
