@@ -1,12 +1,15 @@
-## Sessão dia 22/11/2023:
+<details>
+  <summary><strong>Sessão dia 22/11/2023:</strong></summary>
 
-### Adicionar ao Diagrama:
-- Flag do VGA para o merge sinalizando qual registrador está sendo exibido (Vinicius).
-- Saída H-vsync no módulo de interface VGA para suspender o processador (Mauricio).
+  ## Adicionar ao Diagrama:
+  - Flag do VGA para o merge sinalizando qual registrador está sendo exibido (Vinicius).
+  - Saída H-vsync no módulo de interface VGA para suspender o processador (Mauricio).
+
+</details>
 
 ---
 
-
+# Resumo da Reunião - Sessão 09/11
 
 ## Sprites:
 
@@ -36,9 +39,6 @@
 ### Comunicação:
 - Processador precisa comunicar o platform design.
 
-
-
-
 ## Processador:
 
 ### Tarefas:
@@ -64,3 +64,4 @@
 - Entrega até 13/12.
 - Relatório separado por módulos.
 - Finalização em duas semanas, até 06/12.
+
