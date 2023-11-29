@@ -830,7 +830,6 @@ por vez.
 
 | Papel | Nome| Email |
 |-|-|-|
-
 |COORDENADOR|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
 |SECRETÁRIO(A)|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
 |PARTICIPANTE|Elber Vitor Gonzaga Cerqueira|elbervitor.gc@gmail.com|
@@ -843,6 +842,7 @@ por vez.
 |PARTICIPANTE|Maurício dos Santos de Jesus|mauricio_sj@live.com|
 |PARTICIPANTE|Vinícius Reis Ferreira|viniciusrf@ufba.br|
 |PARTICIPANTE|Yago Cunha Martins Rodrigues|yagocunhamartins@gmail.com|
-<details>
+
+</details>
 
 ---
