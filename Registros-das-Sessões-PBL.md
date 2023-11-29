@@ -826,7 +826,10 @@ por vez.
 - Entrega até 13/12.
 - Relatório separado por módulos.
 - Finalização em duas semanas, até 06/12.
+## Presentes
 
+| Papel | Nome| Email |
+|-|-|-|
 
 |COORDENADOR|Matheus Oliver de Carvalho Cerqueira|matheus.oliver@ufba.br|
 |SECRETÁRIO(A)|Jeisiane Macedo da Silva|jeisianemacedo@yahoo.com.br|
